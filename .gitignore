@@ -1,0 +1,26 @@
+# Data folders (Critical - Do not upload datasets to GitHub)
+data/*
+!data/**/.gitkeep
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.vscode/
+.idea/

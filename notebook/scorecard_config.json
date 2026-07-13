@@ -1,0 +1,11 @@
+{
+  "scaling_params": {
+    "pdo": 50,
+    "odds": 10,
+    "scorecard_points": 500
+  },
+  "risk_bands": {
+    "max_n_bins": 5,
+    "min_bin_size": 0.05
+  }
+}
