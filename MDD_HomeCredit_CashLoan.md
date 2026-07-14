@@ -14,6 +14,7 @@ Tài liệu này trình bày chi tiết quy trình phát triển, kiểm định
 - **Mục tiêu:** Ước lượng xác suất khách hàng sẽ phát sinh nợ xấu (chậm trả nợ) nhằm tự động hóa quyết định phê duyệt.
 - **Thuật toán cốt lõi:** Logistic Regression kết hợp kỹ thuật Phân nhóm Tối ưu (Optimal Binning) và Biến đổi Weight of Evidence (WOE) để xây dựng Thẻ điểm (Scorecard) chuẩn Basel II.
 - **Hiệu năng mô hình:** 
+  - AUC (Area Under Curve): ~ 74.45%
   - GINI: ~ 48.9%
   - KS Statistic: ~ 36.3%
   - Độ ổn định phân phối (PSI): 0.0014 (Cực kỳ ổn định).

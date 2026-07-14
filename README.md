@@ -7,6 +7,9 @@ Mô hình sử dụng sức mạnh của **OptBinning** và thuật toán **Logi
 ## 📊 Kết quả Mô hình (Key Performance Metrics)
 Thay vì phải mở code để xem, dưới đây là kết quả kiểm định sức mạnh của Mô hình (Model Validation) đã được tính toán:
 
+- **Diện tích dưới đường cong ROC (AUC - Area Under Curve):**
+  - AUC (Train): **74.4%**
+  - AUC (Test): **74.45%**
 - **Sức mạnh phân loại (Gini Index):**
   - Gini (Train): **48.8%**
   - Gini (Test): **48.9%** 
